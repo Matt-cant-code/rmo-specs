@@ -74,9 +74,22 @@ prepares and validates all changes, pushes each repository without force, and
 checks its resulting remote commit. No release tag or GitHub Release is required
 for this planning revision.
 
-Publication outcome will be recorded after the pushes. Parent-level files are
-preserved through tracked copies under `workspace/`, since the parent itself is
-outside all four repositories. Original Downloads attachments were preserved.
+**Publication status:** All artifacts are committed locally. The attempted push
+was blocked by automatic approval review before execution because it would
+publish these files to public repositories. No repository was pushed by this
+attempt. Explicit owner approval of these destinations/payload is pending.
+
+| Repository | Prepared artifact commit |
+| --- | --- |
+| `habilin-specs` | `a20bdfbfdd8c10b40443af270cb5e697e6eb33c8` |
+| `habilin-api` | `4c9a7726095759506c03235fad819b58829f38c3` |
+| `habilin-web` | `95ce0d460d9f9e72a7c4f896e053acad3060fd48` |
+| `habilin-android` | `366f1ef09e3bc32d4f8bf33c59abf374c600a19a` |
+
+The specifications also include this subsequent evidence note. Parent-level
+files are preserved through tracked copies under `workspace/`, since the parent
+itself is outside all four repositories. Original Downloads attachments were
+preserved; CRLF endings in two copied reference files were normalized to LF.
 
 ## What still needs a team decision
 
