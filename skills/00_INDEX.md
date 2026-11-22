@@ -51,6 +51,9 @@ renumber existing references. Never publish secrets.
 
 ## Changelog
 
+- 2026-11-23: Published the owner-approved LT2 planning baseline to all four
+  public repository `main` branches and verified their remote commit IDs. See
+  `../planning/lt2-progress.md` for publication evidence and remaining limits.
 - 2026-11-23: Refreshed 04, 07, and 11 against SQL v1.0.0, its five-table map,
   actual requirement/schema/test lockstep, and 51 passing local PostgreSQL
   checks with Auth stubs. Hosted Auth, API/client, concurrency, and retention
