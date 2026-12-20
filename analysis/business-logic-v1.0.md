@@ -52,4 +52,4 @@ The LT2 guide calls for privacy and security by design, location protection, ret
 
 ## Open decisions
 
-Numerical ratings, anonymous versus named posting, the reading gate, platform/framework, precise eligibility, moderation, privacy boundaries, and the company/team name need explicit decisions. `business-logic-v1.1-proposed.md` records the review and `business-logic-v1.1.md` records subsequent user choices without silently treating all proposals as approved.
+Numerical ratings, anonymous versus named posting, the reading gate, platform/framework, precise eligibility, moderation, privacy boundaries, and the company/team name need explicit decisions. `analysis/business-logic-v1.1-proposed.md` records the review and `analysis/business-logic-v1.1.md` records subsequent user choices without silently treating all proposals as approved.

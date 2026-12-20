@@ -6,7 +6,7 @@ Contains the product ecosystem specifications for Habilin.
 
 This describes the intended repository responsibility. At the inspected initial
 commit, this repository contains only `README.md`; no application is implemented.
-Read the parent `AGENTS.md` and the shared `habilin-specs/skills/` documents.
+Read the parent `AGENTS.md` and the shared `habilin-specs/development/skills/` documents.
 The user selected a React/TypeScript web MVP, FastAPI, and Supabase PostgreSQL;
 Android is deferred. Verified Google sign-in with an active `vsu.edu.ph` mailbox
 gates reading and posting; each post may be anonymous or named. CS is the intended

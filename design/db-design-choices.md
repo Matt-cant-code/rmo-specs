@@ -357,11 +357,11 @@ CREATE INDEX IF NOT EXISTS idx_note_workspace ON note (workspace_uuid);
 ## 10. LT2 SQL file versioning
 
 Database file versions are separate from the product release tags in
-`git-guidelines.md`.
+`development/git-guidelines.md`.
 
 | Artifact | Filename progression | When used |
 | --- | --- | --- |
-| Initial complete schema | `db-schema/v1.0.0.sql` | Fresh schema/bootstrap; re-running the same file must be safe. |
+| Initial complete schema | `design/db-schema/v1.0.0.sql` | Fresh schema/bootstrap; re-running the same file must be safe. |
 | Forward migration | `v1.0.0` -> `v1.0.1` -> `v1.0.2` | An additive/idempotent change on an existing baseline. |
 | Full exported SQL snapshot | `v1.0.0` -> `v1.1.0` -> `v1.2.0` | Full Supabase export retained as a new reading/reconstruction baseline. |
 
@@ -378,7 +378,7 @@ MVP, FastAPI, and Supabase PostgreSQL. Ratings, experiences, preparation tips,
 verified `vsu.edu.ph` Google sign-in for reading/posting, and per-post
 anonymous/named presentation are confirmed. The owner also confirmed one editable review per author/company, the 1-5 scale,
 moderator review before publication/revision, and averages from five contributors.
-Other operational defaults in `business-logic-v1.1-proposed.md` remain proposals.
+Other operational defaults in `analysis/business-logic-v1.1-proposed.md` remain proposals.
 
 - **IDs:** Domain tables retain server-only `id bigint GENERATED ALWAYS AS
   IDENTITY` and unique `uuid`. All application relationships use UUIDs, never

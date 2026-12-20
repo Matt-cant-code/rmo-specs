@@ -501,7 +501,7 @@ weekly release tag. A planning commit is not production approval.
 
 Record actual tags, commit IDs, and release dates only when created under the
 required gates. SQL migration/snapshot filenames use the separate database
-versioning convention in `db-design-choices.md`; they are not these release tags.
+versioning convention in `design/db-design-choices.md`; they are not these release tags.
 
 ### Coordinated publication across repositories
 

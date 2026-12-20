@@ -6,8 +6,8 @@ Before starting work, read and follow:
 - `*-android/AGENTS.md`
 - `*-web/AGENTS.md`
 - `*-specs/AGENTS.md`
-- `*-specs/skills/*.md`
-- `*-specs/git-guidelines.md`
+- `*-specs/development/skills/*.md`
+- `*-specs/development/git-guidelines.md`
 
 ## Project status
 

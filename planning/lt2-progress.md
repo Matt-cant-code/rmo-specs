@@ -17,7 +17,7 @@ running application, or production deployment is claimed.
 | 2. Agentic Workspace | Parent and four child `AGENTS.md` files; root `handoff.md`; source guides in specs; VS Code workspace file; tracked parent-file copies in `workspace/`. | Opening VS Code was attempted but the application bundle has no executable in this environment. Open the saved workspace in a working local VS Code installation. |
 | 4. Requirements Determination | Founder-input v1.0; gap review in v1.1-proposed; user-confirmed choices integrated into working v1.1; eighteen handoff files (`00`-`16` plus `INBOX`); customized Git guide. | Retention periods, responsible moderators, operational contacts, and detailed administration remain explicitly proposed. No unconfirmed choice is described as approved. |
 | 5. Environmental Scanning | `planning/sense-making.csv` and Markdown report: 21 findings, all seven factors, three distinct sources per factor, independent scores, verified references, and limitations. CSV structure/length/scoring checks passed. | No survey of VSU students, local adoption estimate, current university OJT-policy validation, or institutional endorsement. |
-| 6. Database Schema | `db-schema/v1.0.0.sql`, model/setup/validation README, reproducible local test harness, and course-required versioning notes in `db-design-choices.md`. | No hosted Supabase deployment or real Google OAuth test. Auth integration, backend/frontend, retention worker, operational staffing, concurrency/load, and backup/deletion drills remain implementation work. |
+| 6. Database Schema | `design/db-schema/v1.0.0.sql`, model/setup/validation README, reproducible local test harness, and course-required versioning notes in `design/db-design-choices.md`. | No hosted Supabase deployment or real Google OAuth test. Auth integration, backend/frontend, retention worker, operational staffing, concurrency/load, and backup/deletion drills remain implementation work. |
 
 ## Founder decisions recorded
 
@@ -36,12 +36,12 @@ private owner links; an authorized database operator can resolve ownership.
 
 ## Requirement and evidence trail
 
-- `business-logic-v1.0.md` preserves the initial founder idea and its original gaps.
-- `business-logic-v1.1-proposed.md` identifies proposed revisions and which ones the founder selected.
-- `business-logic-v1.1.md` integrates the selections and labels remaining operational assumptions.
+- `analysis/business-logic-v1.0.md` preserves the initial founder idea and its original gaps.
+- `analysis/business-logic-v1.1-proposed.md` identifies proposed revisions and which ones the founder selected.
+- `analysis/business-logic-v1.1.md` integrates the selections and labels remaining operational assumptions.
 - `planning/sense-making.md` separates source findings from analyst scores and product implications.
-- `db-schema/README.md` states exact schema behavior, test evidence, and integration limits.
-- `skills/00_INDEX.md` records the README-only starting commits instead of inventing application history.
+- `design/db-schema/README.md` states exact schema behavior, test evidence, and integration limits.
+- `development/skills/00_INDEX.md` records the README-only starting commits instead of inventing application history.
 
 ## Validation record
 

@@ -2,7 +2,7 @@
 
 **Reviewed:** 2026-11-23 (Asia/Manila). **Status:** Evidence-informed planning scan, not a survey of VSU students or an institutional approval.
 
-This scan uses the working [business logic v1.1](../business-logic-v1.1.md): Gleam's web MVP for OJT experiences, preparation tips, and company ratings; Google/Supabase authentication with the exact `vsu.edu.ph` domain for reading and contributing; and anonymous or named presentation per post. React + TypeScript, FastAPI, and Supabase PostgreSQL are the chosen stack; Android and complete offline synchronization are deferred. Institutional email access does not establish CS affiliation or current enrollment.
+This scan uses the working [business logic v1.1](../analysis/business-logic-v1.1.md): Gleam's web MVP for OJT experiences, preparation tips, and company ratings; Google/Supabase authentication with the exact `vsu.edu.ph` domain for reading and contributing; and anonymous or named presentation per post. React + TypeScript, FastAPI, and Supabase PostgreSQL are the chosen stack; Android and complete offline synchronization are deferred. Institutional email access does not establish CS affiliation or current enrollment.
 
 The founder's observation that OJT knowledge is difficult to access through informal conversations is the starting hypothesis. No local prevalence, adoption, internship-outcome, or introversion statistics have been established. The sources below provide theory, external evidence, standards, national context, and policy constraints; their relevance to this particular student community still needs validation.
 

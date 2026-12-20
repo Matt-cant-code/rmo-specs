@@ -14,7 +14,7 @@ habilin-ecosystem/             # local parent; not a Git repository
   habilin-android/README.md    # independent Git repository
 ```
 
-This task adds parent/repository `AGENTS.md` files and this `skills/` folder.
+This task adds parent/repository `AGENTS.md` files and this `development/skills/` folder.
 The LT2 task also prepares source guides, business logic, planning evidence, and
 schema files in `habilin-specs`; consult their own status before using them.
 

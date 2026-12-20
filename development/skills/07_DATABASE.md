@@ -2,12 +2,12 @@
 
 **Purpose:** Review the actual LT2 schema, its invariants, and its validation limits.
 
-**Confidence note:** Verified `db-schema/v1.0.0.sql`, its README, and the local validation harness on 2026-11-23 (Asia/Manila). The validation record reports 51 passing PGlite PostgreSQL checks. No hosted database was changed. The code wins (see 16).
+**Confidence note:** Verified `design/db-schema/v1.0.0.sql`, its README, and the local validation harness on 2026-11-23 (Asia/Manila). The validation record reports 51 passing PGlite PostgreSQL checks. No hosted database was changed. The code wins (see 16).
 
 ## Schema and table map
 
 The proposed Supabase PostgreSQL bootstrap is
-[`../db-schema/v1.0.0.sql`](../db-schema/v1.0.0.sql). Its five tables live in
+[`../../design/db-schema/v1.0.0.sql`](../../design/db-schema/v1.0.0.sql). Its five tables live in
 `habilin_private`; no client-facing base table is exposed.
 
 | Table | Ownership and integrity rules |
@@ -72,5 +72,5 @@ reviewed forward migration instead of editing an applied migration.
 
 Use a disposable database for fresh-install, replay, and permission checks. The
 local harness and exact reproduction commands are in
-[`../db-schema/README.md`](../db-schema/README.md) and 11. Do not use a live
+[`../../design/db-schema/README.md`](../../design/db-schema/README.md) and 11. Do not use a live
 database or production exports as documentation fixtures.

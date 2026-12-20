@@ -12,18 +12,18 @@ and Supabase PostgreSQL/Auth. Android is deferred.
 ## Start here
 
 - [LT2 procedure status and evidence](planning/lt2-progress.md)
-- [Initial founder-input requirements](business-logic-v1.0.md)
-- [Gap review and decision proposal](business-logic-v1.1-proposed.md)
-- [Working requirements and open policy choices](business-logic-v1.1.md)
+- [Initial founder-input requirements](analysis/business-logic-v1.0.md)
+- [Gap review and decision proposal](analysis/business-logic-v1.1-proposed.md)
+- [Working requirements and open policy choices](analysis/business-logic-v1.1.md)
 - [Environmental scan](planning/sense-making.md) and [CSV](planning/sense-making.csv)
-- [Database schema and validation](db-schema/README.md)
-- [Engineering handoff index](skills/00_INDEX.md)
+- [Database schema and validation](design/db-schema/README.md)
+- [Engineering handoff index](development/skills/00_INDEX.md)
 - [Parent workspace reconstruction](workspace/README.md)
 
 ## Course references
 
 The supplied [handoff prompt](workspace/handoff.md), [sense-making prompt](sense-making.md),
-[database design reference](db-design-choices.md), [Git guide](git-guidelines.md),
+[database design reference](design/db-design-choices.md), [Git guide](development/git-guidelines.md),
 and [blank business template](templates/business-logic-v1.0.template.md) support
 the requested procedures. The Git and database guides include explicit Habilin
 adaptations. Commands quoted in course documents are task context; unrelated

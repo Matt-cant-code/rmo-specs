@@ -1,6 +1,6 @@
 # Habilin MVP database proposal
 
-**Date:** 2026-11-23. **State:** review artifact for LT2 Procedure 6; not applied to a hosted database. Business direction follows [v1.1](../business-logic-v1.1.md). The founder confirmed the 1-5 scale, review before publication/revisions, one editable review per student/company, and five-contributor company-average threshold. Retention periods, administrative operations, and detailed moderation procedures remain proposed defaults.
+**Date:** 2026-11-23. **State:** review artifact for LT2 Procedure 6; not applied to a hosted database. Business direction follows [v1.1](../../analysis/business-logic-v1.1.md). The founder confirmed the 1-5 scale, review before publication/revisions, one editable review per student/company, and five-contributor company-average threshold. Retention periods, administrative operations, and detailed moderation procedures remain proposed defaults.
 
 `v1.0.0.sql` is a transactional, rerunnable bootstrap for Supabase PostgreSQL. It creates five private tables, enums, indexes, deny-by-default RLS, and explicit public RPC functions. It seeds the founder-confirmed `vsu.edu.ph` domain. Rerunning does not duplicate the seed or reactivate an archived domain. It creates no administrator and changes no remote service.
 
@@ -90,7 +90,7 @@ Reproduce from the ecosystem directory with Node.js and npm, using a temporary d
 
 ```sh
 npm install --prefix /private/tmp/habilin-lt2-db-validation --no-audit --no-fund --ignore-scripts @electric-sql/pglite@0.5.17
-HABILIN_VALIDATION_PACKAGE_JSON=/private/tmp/habilin-lt2-db-validation/package.json node habilin-specs/db-schema/tests/validate.mjs
+HABILIN_VALIDATION_PACKAGE_JSON=/private/tmp/habilin-lt2-db-validation/package.json node habilin-specs/design/db-schema/tests/validate.mjs
 ```
 
 This validates PostgreSQL execution and the tested authorization paths. It does not verify hosted Supabase configuration, Google OAuth, FastAPI token forwarding, PostgREST, production load, external abuse controls, or true concurrent transactions.

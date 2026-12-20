@@ -6,22 +6,22 @@
 
 ## Current lockstep sets
 
-1. **Workspace identity:** `../../AGENTS.md`, `../../habilin-web/AGENTS.md`,
-   `../../habilin-api/AGENTS.md`, `../../habilin-android/AGENTS.md`, and
-   `../AGENTS.md`. Keep the component responsibilities and confirmed product
+1. **Workspace identity:** `../../../AGENTS.md`, `../../../habilin-web/AGENTS.md`,
+   `../../../habilin-api/AGENTS.md`, `../../../habilin-android/AGENTS.md`, and
+   `../../AGENTS.md`. Keep the component responsibilities and confirmed product
    choices consistent. *Miss →* a future agent can use an obsolete access rule.
 2. **Handoff references:** `00_INDEX.md` and every numbered file named there.
    Update the index when adding a document. *Miss →* knowledge becomes
    undiscoverable or a link silently points to the wrong topic.
-3. **Requirements and schema:** `../business-logic-v1.1.md`,
-   `../business-logic-v1.1-proposed.md`, `../db-schema/v1.0.0.sql`,
-   `../db-schema/README.md`, and `../db-schema/tests/validate.mjs`. Keep the exact
+3. **Requirements and schema:** `../../analysis/business-logic-v1.1.md`,
+   `../../analysis/business-logic-v1.1-proposed.md`, `../../design/db-schema/v1.0.0.sql`,
+   `../../design/db-schema/README.md`, and `../../design/db-schema/tests/validate.mjs`. Keep the exact
    `vsu.edu.ph` Google identity gate, per-post author presentation, one live
    experience per author/company, 1–5 rating, review-before-publication/edit,
    and five-contributor company-summary threshold aligned. *Miss →* the schema
    can deny the intended audience, publish unreviewed edits, or overstate privacy.
-4. **Schema lifecycle:** `../db-design-choices.md`, `../db-schema/README.md`, and
-   SQL version files in `../db-schema/`. Preserve patch forward migrations versus
+4. **Schema lifecycle:** `../../design/db-design-choices.md`, `../../design/db-schema/README.md`, and
+   SQL version files in `../../design/db-schema/`. Preserve patch forward migrations versus
    minor full snapshots and state the supported rerun scope. *Miss →* a changed
    bootstrap can be mistaken for a safe upgrade to an adopted database.
 

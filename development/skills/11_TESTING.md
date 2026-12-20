@@ -2,11 +2,11 @@
 
 **Purpose:** Distinguish executed local SQL checks from untested application and hosted behavior.
 
-**Confidence note:** Reviewed `db-schema/tests/validate.mjs`, SQL v1.0.0, and the schema validation record on 2026-11-23 (Asia/Manila). The recorded run passed 51 local checks using PGlite 0.5.17 (PostgreSQL 18.7 in WebAssembly) with synthetic Auth stubs. The code wins (see 16).
+**Confidence note:** Reviewed `design/db-schema/tests/validate.mjs`, SQL v1.0.0, and the schema validation record on 2026-11-23 (Asia/Manila). The recorded run passed 51 local checks using PGlite 0.5.17 (PostgreSQL 18.7 in WebAssembly) with synthetic Auth stubs. The code wins (see 16).
 
 ## Executed database validation
 
-[`../db-schema/tests/validate.mjs`](../db-schema/tests/validate.mjs) applies the
+[`../../design/db-schema/tests/validate.mjs`](../../design/db-schema/tests/validate.mjs) applies the
 complete bootstrap twice and exercises the database paths below with fictional
 users and companies. The schema README records **51 checks passed**.
 
@@ -30,7 +30,7 @@ From the ecosystem directory, use Node.js/npm with a temporary dependency instal
 
 ```sh
 npm install --prefix /private/tmp/habilin-lt2-db-validation --no-audit --no-fund --ignore-scripts @electric-sql/pglite@0.5.17
-HABILIN_VALIDATION_PACKAGE_JSON=/private/tmp/habilin-lt2-db-validation/package.json node habilin-specs/db-schema/tests/validate.mjs
+HABILIN_VALIDATION_PACKAGE_JSON=/private/tmp/habilin-lt2-db-validation/package.json node habilin-specs/design/db-schema/tests/validate.mjs
 ```
 
 No remote connection or real student record is required. Auth `users`,

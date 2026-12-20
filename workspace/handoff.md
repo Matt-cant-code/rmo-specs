@@ -12,7 +12,7 @@ Write down the *why*. A newcomer can read code. They can't read the outage behin
 guard, the framework that was rejected, or the field nobody can rename because an old client
 still sends it.
 
-Your output is a set of **skills documents** in `*-specs/skills/`. They grow with the codebase:
+Your output is a set of **skills documents** in `*-specs/development/skills/`. They grow with the codebase:
 as it matures, you and the engineers you train keep them current.
 
 ## Standards
